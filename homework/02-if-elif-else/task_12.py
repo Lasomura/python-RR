@@ -43,3 +43,18 @@
 #     К оплате: 170 руб.
 
 # Решение
+
+podpiska = input("Подписка есть (да/нет): ")
+minuti = int(input("Длительность поездки, мин: "))
+
+if podpiska == "да":
+    if minuti <= 30:
+        print("Поездка входит в подписку")
+    else:
+        summa = (minuti - 30) * 5
+        print("К оплате:", summa, "руб.")
+else:
+    summa = 50 + minuti * 8
+    print("К оплате:", summa, "руб.")
+
+
