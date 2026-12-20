@@ -49,3 +49,19 @@
 #     Допущен: False
 
 # Решение
+
+attend = int(input("Посещаемость, %: "))
+labs = int(input("Сдано лабораторных: "))
+debt = int(input("Долг по оплате, руб.: "))
+
+ok_attend = attend >= 75
+ok_labs = labs >= 8
+no_debt = debt == 0
+
+admitted = ok_attend and ok_labs and no_debt
+
+print("Посещаемость:", ok_attend)
+print("Лабораторные:", ok_labs)
+print("Нет долга:", no_debt)
+print("Допущен:", admitted)
+
