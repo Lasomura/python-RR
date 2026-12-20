@@ -35,3 +35,13 @@
 #     Всего шагов: 12000
 
 # Решение
+
+shagi = int(input("Шаги за день (0 — конец): "))
+vsego = 0
+
+while shagi != 0:
+    vsego += shagi
+    shagi = int(input("Шаги за день (0 — конец): "))
+
+print("Всего шагов:", vsego)
+
