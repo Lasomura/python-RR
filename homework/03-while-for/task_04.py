@@ -27,3 +27,11 @@
 #     Сумма цифр: 3
 
 # Решение
+zakaz = int(input("Номер заказа: "))
+summa = 0
+
+while zakaz > 0:
+    summa += zakaz % 10
+    zakaz //= 10
+
+print("Сумма цифр:", summa)
