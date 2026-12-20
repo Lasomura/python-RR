@@ -48,3 +48,20 @@
 #     Попытки закончились
 
 # Решение
+
+
+
+popitka = 1
+
+while popitka <= 5:
+    chislo = int(input("Ваша догадка: "))
+    if chislo == 37:
+        print("Угадано с попытки", popitka)
+        break
+    elif chislo < 37:
+        print("Больше")
+    else:
+        print("Меньше")
+    popitka += 1
+else:
+    print("Попытки закончились")
