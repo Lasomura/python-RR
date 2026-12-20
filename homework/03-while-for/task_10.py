@@ -35,3 +35,14 @@
 #     Итого: 999 руб.
 
 # Решение
+
+
+pokupki = int(input("Число покупок: "))
+summa = 0
+
+for i in range(pokupki):
+    cena = int(input("Цена покупки, руб.: "))
+    summa += cena
+
+print("Итого:", summa, "руб.")
+
