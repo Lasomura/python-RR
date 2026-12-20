@@ -28,3 +28,12 @@
 #     False
 
 # Решение
+bottles = int(input("Количество бутылок: "))
+
+div_6 = bottles % 6 == 0
+div_4 = bottles % 4 == 0
+
+result = div_6 and div_4
+
+print(result)
+
