@@ -30,3 +30,11 @@
 #     Полный билет: False
 
 # Решение
+
+age = int(input("возраст: "))
+
+discount = age < 18 or age >= 65
+full = age >= 18 and age < 65
+
+print("Льготный билет:", discount)
+print("Полный билет:", full)
