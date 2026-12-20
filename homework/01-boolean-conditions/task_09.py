@@ -41,3 +41,14 @@
 #     True
 
 # Решение
+
+price1 = int(input("Цена первого товара, руб.: "))
+price2 = int(input("Цена второго товара, руб.: "))
+
+is_expensive1 = price1 > 1000
+is_expensive2 = price2 > 1000
+
+coupon = (is_expensive1 and not is_expensive2) or (not is_expensive1 and is_expensive2)
+
+print(coupon)
+
