@@ -46,3 +46,19 @@
 #     Средний балл: 4.50
 
 # Решение
+
+
+ocenka = int(input("Оценка (0 — конец): "))
+summa = 0
+kolvo = 0
+
+while ocenka != 0:
+    summa += ocenka
+    kolvo += 1
+    ocenka = int(input("Оценка (0 — конец): "))
+
+if kolvo == 0:
+    print("Оценок нет")
+else:
+    sredniy = summa / kolvo
+    print(f"Средний балл: {sredniy:.2f}")
