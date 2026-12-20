@@ -27,3 +27,11 @@
 #     Цифр: 7
 
 # Решение
+chislo = int(input("Натуральное число: "))
+cifri = 0
+
+while chislo > 0:
+    cifri += 1
+    chislo //= 10
+
+print("Цифр:", cifri)
