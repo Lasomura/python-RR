@@ -47,3 +47,18 @@
 #     Отпуск согласован
 
 # Решение
+
+
+mesyaci = int(input("Отработано месяцев: "))
+dni = int(input("Дней отпуска: "))
+
+if mesyaci < 6:
+    print("Отпуск пока недоступен")
+else:
+    dostupno = mesyaci * 28 // 12
+    print("Доступно дней:", dostupno)
+    if dni <= dostupno:
+        print("Отпуск согласован")
+    else:
+        print("Не хватает дней:", dni - dostupno)
+
