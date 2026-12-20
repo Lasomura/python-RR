@@ -50,3 +50,14 @@
 #     Можно на аттракцион: False
 
 # Решение
+height = int(input("Рост, см: "))
+age = int(input("Возраст: "))
+adult = input("Со взрослым (да/нет): ")
+
+is_tall = height >= 120
+is_old = age >= 10
+with_adult = adult == "да"
+
+result = is_tall and (is_old or with_adult)
+
+print("Можно на аттракцион:", result)
