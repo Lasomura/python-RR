@@ -36,3 +36,12 @@
 #     Старт!
 
 # Решение
+
+sekundi = int(input("Секунд до старта: "))
+
+while sekundi >= 1:
+    print(sekundi)
+    sekundi -= 1
+
+print("Старт!")
+
