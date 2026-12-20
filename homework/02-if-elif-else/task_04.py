@@ -51,3 +51,13 @@
 #     Опоздание на 3 ч
 
 # Решение
+nachalo = int(input("Начало интервала, ч: "))
+konec = int(input("Конец интервала, ч: "))
+priehal = int(input("Курьер приехал, ч: "))
+
+if priehal < nachalo:
+    print("Раньше интервала")
+elif priehal <= konec:
+    print("Вовремя")
+else:
+    print("Опоздание на", priehal - konec, "ч")
