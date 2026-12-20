@@ -49,3 +49,15 @@
 #     False
 
 # Решение
+
+kassa1 = input("Касса 1 открыта (да/нет): ") == "да"
+kassa2 = input("Касса 2 открыта (да/нет): ") == "да"
+kassa3 = input("Касса 3 открыта (да/нет): ") == "да"
+
+only1 = kassa1 and not kassa2 and not kassa3
+only2 = not kassa1 and kassa2 and not kassa3
+only3 = not kassa1 and not kassa2 and kassa3
+
+result = only1 or only2 or only3
+
+print(result)
