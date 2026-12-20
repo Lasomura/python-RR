@@ -54,3 +54,9 @@
 #     -2 x 10 = -20
 
 # Решение
+
+chislo = int(input("Число: "))
+
+for i in range(1, 11):
+    print(f"{chislo} x {i} = {chislo * i}")
+
