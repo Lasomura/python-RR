@@ -44,3 +44,18 @@
 #     Позвонить покупателю: False
 
 # Решение
+
+oplachen = input("Заказ оплачен (да/нет): ")
+tovar_est = input("Товар есть (да/нет): ")
+adres_est = input("Адрес указан (да/нет): ")
+
+proverka_oplati = oplachen == "да"
+proverka_tovara = tovar_est == "да"
+proverka_adresa = adres_est == "да"
+
+mozhno_otpravit = proverka_oplati and proverka_tovara and proverka_adresa
+nado_pozvonit = proverka_oplati and not proverka_adresa
+
+print("Можно отправлять:", mozhno_otpravit)
+print("Позвонить покупателю:", nado_pozvonit)
+
