@@ -51,3 +51,21 @@
 #     Штраф: 5000 руб.
 
 # Решение
+
+limit = int(input("Разрешённая скорость, км/ч: "))
+actual = int(input("Фактическая скорость, км/ч: "))
+
+overspeed = actual - limit
+
+if overspeed <= 20:
+    fine = 0
+elif overspeed <= 40:
+    fine = 750
+elif overspeed <= 60:
+    fine = 1500
+elif overspeed <= 80:
+    fine = 2500
+else:
+    fine = 5000
+
+print("Штраф:", fine, "руб.")
