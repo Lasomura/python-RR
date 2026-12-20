@@ -31,3 +31,17 @@
 #     Сессия закрыта: False
 
 # Решение
+
+exam1 = int(input("Балл за первый экзамен: "))
+exam2 = int(input("Балл за второй экзамен: "))
+exam3 = int(input("Балл за третий экзамен: "))
+
+pass1 = exam1 >= 40
+pass2 = exam2 >= 40
+pass3 = exam3 >= 40
+
+passed = pass1 + pass2 + pass3
+session = pass1 and pass2 and pass3
+
+print("Сдано экзаменов:", passed)
+print("Сессия закрыта:", session)
