@@ -26,3 +26,14 @@
 #   []
 
 # Решение
+n = int(input())
+
+queue = []
+for i in range(n):
+    queue.append(input())
+
+first = queue.pop(0)
+
+print("Вызван:", first)
+print(queue)
+
