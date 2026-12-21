@@ -32,3 +32,14 @@
 #   Товаров: 1
 
 # Решение
+
+
+items = []
+name = input()
+
+while name != "хватит":
+    items.append(name)
+    name = input()
+
+print(items)
+print("Товаров:", len(items))
