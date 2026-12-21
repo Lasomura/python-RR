@@ -32,3 +32,8 @@
 #   [9, 7, 5, 3]
 
 # Решение
+
+
+shifts = [int(input()), int(input()), int(input()), int(input()), int(input()), int(input()), int(input())]
+
+print(shifts[::2])
