@@ -39,3 +39,20 @@
 #   Всего: 1
 
 # Решение
+
+
+n1 = int(input())
+shop1 = []
+for i in range(n1):
+    shop1.append(int(input()))
+
+n2 = int(input())
+shop2 = []
+for i in range(n2):
+    shop2.append(int(input()))
+
+shop1.extend(shop2)
+
+print(shop1)
+print("всего:", len(shop1))
+
