@@ -26,3 +26,12 @@
 #   29.02.2024
 
 # Решение
+
+s = input()
+
+YEAR = slice(0, 4)
+MONTH = slice(4, 6)
+DAY = slice(6, 8)
+
+print(f"{s[DAY]}.{s[MONTH]}.{s[YEAR]}")
+
