@@ -26,3 +26,9 @@
 #   ['Орлов', 'Серова', 'Ким']
 
 # Решение
+names = ["Орлов", "Серова", "Ким", "Попов"]
+cancel = input()
+
+names.remove(cancel)
+
+print(names)
