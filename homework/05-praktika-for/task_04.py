@@ -26,3 +26,11 @@
 #   
 
 # Решение
+
+word = input()
+
+res = ""
+for ch in word:
+    res += ch * 2
+
+print(res)
