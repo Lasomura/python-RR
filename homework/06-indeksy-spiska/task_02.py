@@ -32,3 +32,10 @@
 #   3: 5
 
 # Решение
+
+
+nums = [int(input()), int(input()), int(input()), int(input())]
+
+for i in range(len(nums)):
+    print(f"{i}: {nums[i]}")
+
