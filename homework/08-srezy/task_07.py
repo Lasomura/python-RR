@@ -38,3 +38,15 @@
 #   Итоговая оценка: 1.00
 
 # Решение
+
+
+marks = [int(input()), int(input()), int(input()), int(input()), int(input())]
+
+mid = marks[1:-1]
+total = 0
+for x in mid:
+    total += x
+
+avg = total / len(mid)
+print(f"Итоговая оценка: {avg:.2f}")
+
