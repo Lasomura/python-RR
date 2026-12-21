@@ -41,3 +41,16 @@
 #   [8, 6, 4]
 
 # Решение
+
+a = int(input())
+b = int(input())
+c = int(input())
+
+part = slice(a, b, c)
+nums = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+
+print("start:", part.start)
+print("stop:", part.stop)
+print("step:", part.step)
+print(nums[part])
+
