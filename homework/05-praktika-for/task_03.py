@@ -34,3 +34,15 @@
 #   Пятёрок: 0
 
 # Решение
+
+
+n = int(input())
+
+count = 0
+for i in range(n):
+    mark = int(input())
+    if mark == 5:
+        count += 1
+
+print("Пятёрок:", count)
+
