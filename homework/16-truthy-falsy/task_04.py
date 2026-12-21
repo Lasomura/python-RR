@@ -28,3 +28,14 @@
 #   Не заполнено: почта
 
 # Решение
+
+name = input()
+mail = input()
+
+if name and mail:
+    print("Форма заполнена")
+else:
+    if not name:
+        print("Не заполнено: имя")
+    if not mail:
+        print("Не заполнено: почта")
