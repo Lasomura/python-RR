@@ -30,3 +30,16 @@
 #   Сидоров: 2
 
 # Решение
+
+n = int(input())
+
+names = []
+for i in range(n):
+    names.append(input())
+
+marks = []
+for i in range(n):
+    marks.append(int(input()))
+
+for name, mark in zip(names, marks):
+    print(f"{name}: {mark}")
