@@ -26,3 +26,16 @@
 #   []
 
 # Решение
+
+
+n = int(input())
+
+words = []
+for i in range(n):
+    words.append(input())
+
+last = words.pop()
+
+print("Убран:", last)
+print(words)
+
