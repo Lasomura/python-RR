@@ -47,3 +47,22 @@
 #     Среднее: 7.00
 
 # Решение
+
+
+n = int(input("Число показаний: "))
+first = int(input("показание, C: "))
+
+low = first
+total = first
+
+for i in range(n - 1):
+    temp = int(input("Показание, C: "))
+    total += temp
+    if temp < low:
+        low = temp
+
+avg = total / n
+
+print("Минимум:", low)
+print(f"Среднее: {avg:.2f}")
+
