@@ -29,3 +29,12 @@
 #   С конца:
 
 # Решение
+
+days = input()
+
+step2 = slice(None, None, 2)
+rev = slice(None, None, -1)
+
+print("Через день:", days[step2])
+print("С конца:", days[rev])
+
