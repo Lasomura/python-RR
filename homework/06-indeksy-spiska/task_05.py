@@ -30,3 +30,12 @@
 #   Сумма: 3
 
 # Решение
+
+nums = [int(input()), int(input()), int(input()), int(input()), int(input()), int(input())]
+
+total = 0
+for i in range(len(nums)):
+    if i % 2 == 0:
+        total += nums[i]
+
+print("Сумма:", total)
