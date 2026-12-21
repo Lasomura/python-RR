@@ -32,3 +32,13 @@
 #   
 
 # Решение
+
+
+n = int(input())
+
+log = []
+for i in range(n):
+    log.append(input())
+
+for item in reversed(log):
+    print(item)
