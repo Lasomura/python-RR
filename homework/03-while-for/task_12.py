@@ -28,3 +28,17 @@
 #     Слов: 0
 
 # Решение
+
+
+text = input("Фраза: ")
+
+if text == "":
+    words = 0
+else:
+    spaces = 0
+    for ch in text:
+        if ch == " ":
+            spaces += 1
+    words = spaces + 1
+
+print("Слов:", words)
