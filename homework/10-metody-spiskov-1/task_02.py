@@ -20,3 +20,11 @@
 #   [1, 1041, 1042, 1043]
 
 # Решение
+
+orders = [1041, 1042, 1043]
+new_id = int(input())
+
+orders.insert(0, new_id)
+
+print(orders)
+
