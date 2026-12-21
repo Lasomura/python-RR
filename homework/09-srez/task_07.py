@@ -30,3 +30,13 @@
 #   
 
 # Решение
+
+n = int(input())
+
+start_t = slice(0, 5)
+end_t = slice(6, 11)
+room = slice(12, None)
+
+for i in range(n):
+    line = input()
+    print(f"{line[room]}: начало {line[start_t]}, конец {line[end_t]}")
