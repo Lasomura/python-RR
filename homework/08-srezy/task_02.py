@@ -30,3 +30,8 @@
 #   [1, 1]
 
 # Решение
+
+nums = [int(input()), int(input()), int(input()), int(input()), int(input()), int(input())]
+
+print(nums[-2:])
+
