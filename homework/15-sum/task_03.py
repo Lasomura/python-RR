@@ -33,3 +33,12 @@
 #   Баланс: 250
 
 # Решение
+
+start = int(input())
+n = int(input())
+
+ops = []
+for i in range(n):
+    ops.append(int(input()))
+
+print("Баланс:", sum(ops, start))
